@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>3kings_c09_minh_r2</name>
+      <size>20</size>
+      <mode>interpolation</mode>
+    </task>
+  </meta>
+  <track id="0" label="lane">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="540.0" xbr="300.0" ybr="620.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="539.2" xbr="300.0" ybr="618.5">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="538.5" xbr="300.0" ybr="617.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="537.8" xbr="300.0" ybr="615.5">
+      <attribute name="color">yellow</attribute>
+      <attribute name="style">solid</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="537.0" xbr="300.0" ybr="614.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="537.2" xbr="300.0" ybr="614.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="537.5" xbr="300.0" ybr="614.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="537.8" xbr="300.0" ybr="614.0">
+      <attribute name="color">yellow</attribute>
+      <attribute name="style">solid</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="538.0" xbr="300.0" ybr="614.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="539.0" xbr="300.0" ybr="614.2">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="10" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="540.0" xbr="300.0" ybr="614.5">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="11" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="541.0" xbr="300.0" ybr="614.8">
+      <attribute name="color">yellow</attribute>
+      <attribute name="style">solid</attribute>
+    </box>
+    <box frame="12" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="542.0" xbr="300.0" ybr="615.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="13" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="540.5" xbr="300.0" ybr="614.5">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="14" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="539.0" xbr="300.0" ybr="614.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="15" outside="0" occluded="1" keyframe="1" xtl="210.0" ytl="524.0" xbr="360.0" ybr="560.0">
+      <attribute name="color">yellow</attribute>
+      <attribute name="style">solid</attribute>
+    </box>
+    <box frame="16" outside="0" occluded="1" keyframe="1" xtl="275.0" ytl="510.0" xbr="390.0" ybr="537.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="17" outside="1" occluded="0" keyframe="1" xtl="275.0" ytl="510.0" xbr="390.0" ybr="537.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+  </track>
+  <track id="1" label="lane">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="551.0" xbr="300.0" ybr="634.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="550.2" xbr="300.0" ybr="632.5">
+      <attribute name="color">yellow</attribute>
+      <attribute name="style">solid</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="549.5" xbr="300.0" ybr="631.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="548.8" xbr="300.0" ybr="629.5">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="548.0" xbr="300.0" ybr="628.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="548.2" xbr="300.0" ybr="628.0">
+      <attribute name="color">yellow</attribute>
+      <attribute name="style">solid</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="548.5" xbr="300.0" ybr="628.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="548.8" xbr="300.0" ybr="628.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="549.0" xbr="300.0" ybr="628.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="550.0" xbr="300.0" ybr="628.2">
+      <attribute name="color">yellow</attribute>
+      <attribute name="style">solid</attribute>
+    </box>
+    <box frame="10" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="551.0" xbr="300.0" ybr="628.5">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="11" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="552.0" xbr="300.0" ybr="628.8">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="12" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="553.0" xbr="300.0" ybr="629.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="13" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="551.5" xbr="300.0" ybr="628.5">
+      <attribute name="color">yellow</attribute>
+      <attribute name="style">solid</attribute>
+    </box>
+    <box frame="14" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="550.0" xbr="300.0" ybr="628.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="15" outside="0" occluded="1" keyframe="1" xtl="210.0" ytl="535.0" xbr="360.0" ybr="574.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="16" outside="0" occluded="1" keyframe="1" xtl="275.0" ytl="521.0" xbr="390.0" ybr="551.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+    <box frame="17" outside="1" occluded="0" keyframe="1" xtl="275.0" ytl="521.0" xbr="390.0" ybr="551.0">
+      <attribute name="style">solid</attribute>
+      <attribute name="color">yellow</attribute>
+    </box>
+  </track>
+  <track id="2" label="drivable">
+    <box frame="0" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="489.0" xbr="1250.0" ybr="719.0" />
+    <box frame="1" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="488.0" xbr="1250.0" ybr="719.0" />
+    <box frame="2" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="487.0" xbr="1243.0" ybr="719.0" />
+    <box frame="3" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="487.0" xbr="1239.0" ybr="719.0" />
+    <box frame="4" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="487.0" xbr="1235.0" ybr="719.0" />
+    <box frame="5" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="486.0" xbr="1231.0" ybr="719.0" />
+    <box frame="6" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="486.0" xbr="1228.0" ybr="719.0" />
+    <box frame="7" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="486.0" xbr="1225.0" ybr="719.0" />
+    <box frame="8" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="485.0" xbr="1223.0" ybr="719.0" />
+    <box frame="9" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="485.0" xbr="1222.0" ybr="719.0" />
+    <box frame="10" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="485.0" xbr="1220.0" ybr="719.0" />
+    <box frame="11" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="485.0" xbr="1219.0" ybr="719.0" />
+    <box frame="12" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="484.0" xbr="1216.0" ybr="719.0" />
+    <box frame="13" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="484.0" xbr="1214.0" ybr="719.0" />
+    <box frame="14" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="483.0" xbr="1213.0" ybr="719.0" />
+    <box frame="15" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="483.0" xbr="1211.0" ybr="719.0" />
+    <box frame="16" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="482.0" xbr="1210.0" ybr="719.0" />
+    <box frame="17" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="481.0" xbr="1209.0" ybr="719.0" />
+    <box frame="18" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="480.0" xbr="1208.0" ybr="719.0" />
+    <box frame="19" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="480.0" xbr="1207.0" ybr="719.0" />
+  </track>
+</annotations>

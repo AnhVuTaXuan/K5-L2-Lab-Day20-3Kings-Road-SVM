@@ -1,0 +1,169 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>3kings_c10_minh_r2</name>
+      <size>20</size>
+      <mode>interpolation</mode>
+    </task>
+  </meta>
+  <track id="0" label="drivable">
+    <box frame="0" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="432.0" xbr="1279.0" ybr="719.0" />
+    <box frame="1" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="420.0" xbr="1279.0" ybr="719.0" />
+    <box frame="2" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="409.0" xbr="1279.0" ybr="719.0" />
+    <box frame="3" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="409.0" xbr="1279.0" ybr="719.0" />
+    <box frame="4" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="397.0" xbr="1279.0" ybr="719.0" />
+    <box frame="5" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="379.0" xbr="1279.0" ybr="719.0" />
+    <box frame="6" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="345.0" xbr="1279.0" ybr="719.0" />
+    <box frame="7" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="350.0" xbr="1279.0" ybr="719.0" />
+    <box frame="8" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="349.0" xbr="1279.0" ybr="719.0" />
+    <box frame="9" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="340.0" xbr="1279.0" ybr="719.0" />
+    <box frame="10" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="341.0" xbr="1279.0" ybr="719.0" />
+    <box frame="11" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="335.0" xbr="1279.0" ybr="719.0" />
+    <box frame="12" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="305.0" xbr="1279.0" ybr="719.0" />
+    <box frame="13" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="298.0" xbr="1279.0" ybr="719.0" />
+    <box frame="14" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="313.7" xbr="1279.0" ybr="719.0" />
+    <box frame="15" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="329.0" xbr="1279.0" ybr="719.0" />
+    <box frame="16" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="313.0" xbr="1279.0" ybr="719.0" />
+    <box frame="17" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="305.0" xbr="1279.0" ybr="719.0" />
+    <box frame="18" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="304.0" xbr="1279.0" ybr="719.0" />
+    <box frame="19" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="316.0" xbr="1279.0" ybr="719.0" />
+  </track>
+  <track id="1" label="lane">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="908.0" ytl="460.0" xbr="974.0" ybr="466.0">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="855.0" ytl="474.0" xbr="909.0" ybr="480.0">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="842.0" ytl="500.0" xbr="903.0" ybr="508.0">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="773.0" ytl="454.4" xbr="1065.0" ybr="481.0">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="699.0" ytl="459.8" xbr="1016.0" ybr="485.5">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="555.6" ytl="427.1" xbr="1092.0" ybr="497.6">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="1" xtl="260.0" ytl="488.0" xbr="796.0" ybr="603.0">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="103.8" ytl="457.6" xbr="660.2" ybr="554.6">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="1.5" ytl="465.3" xbr="591.0" ybr="589.8">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="0.7" ytl="461.7" xbr="555.0" ybr="587.2">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="10" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="461.2" xbr="504.0" ybr="585.0">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="11" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="472.6" xbr="418.0" ybr="593.0">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="12" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="513.6" xbr="294.0" ybr="597.9">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="13" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="575.0" xbr="90.0" ybr="608.0">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <polyline frame="14" outside="0" occluded="1" keyframe="1" points="0.0,575.0;90.0,575.0;90.0,608.0;0.0,608.0">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <polyline frame="15" outside="0" occluded="1" keyframe="1" points="0.0,575.0;90.0,575.0;90.0,608.0;0.0,608.0">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </polyline>
+    <box frame="16" outside="0" occluded="0" keyframe="1" xtl="467.9" ytl="423.1" xbr="511.8" ybr="444.3">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="17" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="433.9" xbr="471.0" ybr="644.0">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="18" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="443.0" xbr="440.0" ybr="640.0">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="19" outside="0" occluded="0" keyframe="1" xtl="0.0" ytl="451.2" xbr="419.0" ybr="659.0">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+  </track>
+  <track id="2" label="lane">
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="1220.0" ytl="409.0" xbr="1238.0" ybr="431.0">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="1045.0" ytl="407.0" xbr="1063.0" ybr="429.0">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="1041.0" ytl="395.0" xbr="1059.0" ybr="416.0">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </box>
+    <box frame="10" outside="0" occluded="0" keyframe="1" xtl="1035.3" ytl="376.6" xbr="1054.8" ybr="397.3">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </box>
+    <box frame="11" outside="0" occluded="0" keyframe="1" xtl="1016.8" ytl="369.6" xbr="1035.9" ybr="389.9">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="12" outside="0" occluded="0" keyframe="1" xtl="988.0" ytl="375.0" xbr="1006.0" ybr="406.0">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="13" outside="0" occluded="0" keyframe="1" xtl="960.2" ytl="372.6" xbr="968.8" ybr="403.4">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </box>
+    <box frame="14" outside="0" occluded="0" keyframe="1" xtl="922.0" ytl="377.7" xbr="931.3" ybr="412.7">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </box>
+    <box frame="15" outside="0" occluded="0" keyframe="1" xtl="878.3" ytl="391.9" xbr="890.2" ybr="432.1">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="16" outside="0" occluded="0" keyframe="1" xtl="838.3" ytl="405.1" xbr="851.1" ybr="462.8">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+    <box frame="17" outside="0" occluded="0" keyframe="1" xtl="805.3" ytl="354.9" xbr="842.3" ybr="492.9">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </box>
+    <box frame="18" outside="0" occluded="0" keyframe="1" xtl="777.3" ytl="363.9" xbr="819.5" ybr="547.0">
+      <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
+    </box>
+    <box frame="19" outside="0" occluded="0" keyframe="1" xtl="748.2" ytl="376.0" xbr="795.2" ybr="645.0">
+      <attribute name="style">dashed</attribute>
+      <attribute name="color">white</attribute>
+    </box>
+  </track>
+</annotations>
