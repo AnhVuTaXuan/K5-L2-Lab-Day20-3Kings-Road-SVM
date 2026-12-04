@@ -1,1 +1,6 @@
 ec_id,clip,frame,description,vu_choice,van_choice,minh_choice,triage_type,cr_id
+EC-01,c01,f00-f19,"Đường không có vạch sơn rõ: có vẽ lane giả định hay bỏ qua?",không vẽ lane,vẽ lane,không vẽ lane,B,CR-3Kings-01
+EC-02,c01,f00-f08,"Biển tên ngõ (NGÕ 151) và biển nhỏ ở xa: có tính là traffic_sign và gán group=guide?",chỉ gán biển cấm rõ,gán cả biển nhỏ/ngõ,gán biển cấm + ngõ,B,CR-3Kings-02
+EC-03,c02,f05-f15,"Xe máy chạy hàng ngang che phần mặt đường bên phải: kéo drivable qua xe máy tới mép cỏ hay dừng ở xe?",kéo convex qua xe,kéo rộng sát mép đường,kéo rộng sát mép đường,B,CR-3Kings-03
+EC-04,c02,f10-f19,"Chói nắng ngược sáng ở cuối clip làm mờ vạch làn phía xa",không đoán vạch xa,vẽ tiếp vạch mờ,vẽ đoạn thấy rõ,C,CR-3Kings-04
+EC-05,c01,f06-f14,"Đổi thuộc tính traffic_sign.group giữa chừng trên cùng biển (flicker 0.034) và track ngắt không có occluded (QCV-24)",giữ cố định thuộc tính,đổi giữa chừng,giữ cố định thuộc tính,A,
