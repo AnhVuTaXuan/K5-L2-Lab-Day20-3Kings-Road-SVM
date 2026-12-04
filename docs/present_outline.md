@@ -1,25 +1,9 @@
-# Khuôn 5 Slide Present (4 phút trình bày + 1 phút hỏi đáp)
+# Khuôn 5 slide - theo bản Downloads
 
-> Lưu ý: Mọi kết luận đều phải có số liệu đi kèm để tránh bị trừ 5 điểm/lỗi. Export thành `docs/present.pdf` trước khi nộp.
+Mọi số liệu phải đo thật. Ảnh đưa vào slide phải làm mờ mặt, biển số, GPS. Chưa có dữ liệu mới thì để trống, không thay bằng số từ 3 clip 50 frame.
 
-## Slide 1: Clip & Pre-label
-- Gói dữ liệu: 10 clips (1 overlap + 6 riêng + 3 stretch), 5 fps, 50 frames/clip, 5 lớp cốt lõi.
-- Model pre-label: *(Tên model)* — Accept: `X%`, Edit: `Y%`, Delete: `Z%`, Missed: `N` tracks.
-- 3 điểm model bỏ sót chính: ...
-
-## Slide 2: Quy trình & Phân vai (Đổi vai Round 1 ↔ Round 2)
-- Round 1: Vũ (Guideline Owner + Annotator C) | Văn (Pre-label Lead + Annotator A) | Minh (Reviewer + Annotator B).
-- Round 2: Vũ (Sửa nhãn v1 + Slide) | Văn (Reviewer / QA Lead + Team-gold) | Minh (Guideline Owner + Form/Changelog).
-
-## Slide 3: Đồng thuận `v0 → v1`
-- Bảng số liệu: Overall F1 (`... → ...`), Polyline dev (`... → ... px`), Kappa (`... → ...`), ID switch (`... → ...`), Flicker (`... → ...`).
-- Bài học về chỉ số bất ngờ nhất: ...
-
-## Slide 4: 2 Edge Case tiêu biểu & Cập nhật Guideline
-- Edge case 1 (`clip + frame`): Bất đồng gì → Form `CR-3Kings-01` → Kết quả Coach (`Approve`).
-- Edge case 2 (`clip + frame`): Bất đồng gì → Form `CR-3Kings-02` → Kết quả Coach (`Approve/Need info`).
-
-## Slide 5: Quyết định QA & Bài học
-- QA mẫu (`N >= 60` nhãn): Lỗi nặng `0`, Lỗi chính `X% (<= 5%)`, Lỗi nhẹ `Y`.
-- Quyết định: **RELEASE / HOLD / REWORK** — Lý do cụ thể.
-- 1 bài học rút ra của nhóm: ...
+1. Dữ liệu/pre-label: 10 video khác nhau, 10 clip x20 frame, 2 overlap; nguồn, giấy phép, bốn loại cảnh, clip loại và lý do; model, accept/edit/delete/missed.
+2. Quy trình/phân vai: Data lead, annotator, Reviewer, Guideline owner; đổi vai Round 2. Nhóm 3 người cần chốt cách kiêm vai.
+3. Đồng thuận v0/v1: cả 2 overlap và loại cảnh; F1, lệch polyline, kappa, ID switch, flicker. Không giả định nhóm đã gán độc lập.
+4. Hai edge case thật, loại A-D, bằng chứng đã che thông tin cá nhân; form và quyết định coach thật.
+5. QA: >=60 nhãn và QCD-25/26/27 trên toàn gói; quyết định, rủi ro, bài học.

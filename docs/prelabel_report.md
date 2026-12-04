@@ -1,7 +1,7 @@
 # Báo cáo đánh giá Pre-label (Task 2 — Nhóm 3Kings)
 
-- **Clip thử nghiệm:** `clip_01_overlap.mp4` (50 frames, 5 fps)
-- **Model sử dụng:** *(Điền tên model / pipeline dự phòng đã dùng cho từng lớp)*
+- **Clip thử nghiệm:** Chưa chọn: 1 clip hợp lệ 20 frame, ưu tiên clip riêng có giao lộ
+- **Model sử dụng:** Chưa chạy theo gói mới. YOLOP + YOLO11 đã chạy trên bộ 50 frame cũ, không tính là kết quả mới.
 - **Số track đánh giá:** 10 track đầu tiên (chạy bằng `python scripts/prelabel_acceptance.py --pre ... --edited ... --max-tracks 10`)
 
 ## 1. Bảng thống kê Accept / Edit / Delete / Missed

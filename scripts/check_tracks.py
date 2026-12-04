@@ -22,7 +22,7 @@ def _center(obs: ShapeObs) -> Tuple[float, float]:
 def check_file(
     tracks: Dict[int, Track],
     jump_px: float = 10.0,
-    total_frames: int = 50,
+    total_frames: int = 20,
     width: int = 1280,
     height: int = 720,
 ) -> List[Dict[str, object]]:
@@ -148,7 +148,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Check QCV-21..24 video QA rules on CVAT XML.")
     parser.add_argument("--file", help="CVAT video 1.1 XML file.")
     parser.add_argument("--jump-px", type=float, default=10.0)
-    parser.add_argument("--frames", type=int, default=50)
+    parser.add_argument("--frames", type=int, default=20)
     parser.add_argument("--selftest", action="store_true")
     args = parser.parse_args()
 

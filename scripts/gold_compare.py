@@ -28,11 +28,16 @@ def evaluate_qc_decision(qc_csv_path: str | Path) -> Dict[str, object]:
             lbl_id = (row.get("sample_id") or "").strip()
             if not lbl_id:
                 continue
-            sample_count += 1
+            is_data = (row.get("error_code") or "").strip().startswith("QCD-")
+            if not is_data:
+                sample_count += 1
             sev = (row.get("severity") or "").strip().lower()
             status = (row.get("status") or "").strip().lower()
-            if status in ("pending", "hold", "cho_duyet"):
+            missing_source = (row.get("error_code") or "").strip() == "QCD-25" and status in ("missing_source", "missing_info", "pending", "hold")
+            if status in ("pending", "hold", "cho_duyet") or missing_source:
                 pending += 1
+            if missing_source:
+                continue
             if sev in ("critical", "nang"):
                 critical += 1
             elif sev in ("major", "chinh"):

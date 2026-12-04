@@ -7,7 +7,7 @@ Guideline là bản đề xuất để đọc chung, làm pilot rồi thống nh
 1. Đọc guideline_v0.pdf; đối chiếu lớp/thuộc tính với Road v2.0 khi được coach phát. Các giá trị thuộc tính lấy từ mẫu repo và schema CVAT hiện có; HTML không liệt kê đầy đủ chúng.
 2. Làm ba frame pilot đề xuất. Ghi quan sát thật, không sao chép các dòng ví dụ trong edge_cases.csv làm bằng chứng.
 3. Thống nhất cách vẽ lane đôi, crosswalk theo cụm, box cụm đèn, drivable theo vùng đường rồi đóng băng v0.
-4. Mỗi annotator cần bản overlap riêng, cùng video/pre-label. Task 3Kings_clip01_van là bản Văn; còn thiếu bản Vũ/Minh thì tạo riêng trước Round 1. Ba task hiện tại chưa phải toàn bộ gói 7 clip của lab.
+4. Mỗi annotator cần bản overlap riêng, cùng video/pre-label. Hai overlap phải có task riêng cho mỗi annotator, tạo từ 20 JPG theo thứ tự. Ba task 50 frame hiện có là bản cũ, chưa phải dữ liệu mới.
 
 ## Khi review
 
@@ -24,4 +24,6 @@ Guideline là bản đề xuất để đọc chung, làm pilot rồi thống nh
 
 QA sau Round 2: lấy mẫu ít nhất 60 nhãn. Có lỗi nặng hoặc lỗi chính trên 5% thì Rework; còn ca mơ hồ chờ quyết định thì Hold; không vướng các điều kiện trên thì Release. Nhảy hình học trên 10 px chỉ là QCV-23 khi không do chuyển động xe; cảnh báo script phải xác minh bằng ảnh.
 
-Nguồn: Lab_Day_20.html, mục 3, Task 1-6, mục 7. Đây là checklist thực hiện, chưa phải kết quả pilot/IAA/QC hay chấp thuận của coach.
+Nguồn: Downloads/Lab_Day_20.html, mục 3, Task 1-6, mục 7. Đây là checklist thực hiện, chưa phải kết quả pilot/IAA/QC hay chấp thuận của coach.
+
+Áp dụng [bản yêu cầu mới](lab_version.md): 2 overlap, 20 frame/clip, nguồn hợp lệ trước CVAT; kiểm QCD-25/26/27. Lỗi dữ liệu loại D ghi sources.csv.note. QCD-25 thiếu thông tin nguồn là Hold; nguồn không được phép phải loại.

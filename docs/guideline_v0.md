@@ -5,12 +5,12 @@
 | Phiên bản | **v0 - bản đề xuất để thống nhất trước Round 1** |
 | Ngày | 04/12/2026 |
 | Thành viên | Vũ, Văn, Minh |
-| Phạm vi hiện tại | `clip_01_overlap`, `clip_04_van`, `clip_05_van` |
-| Dữ liệu | 10 giây/clip · 5 fps · 50 frame (`0-49`) · rộng 1280 px |
+| Phạm vi hiện tại | `c01-c10` sau khi kiểm nguồn; chọn 2 overlap |
+| Dữ liệu | 4 giây/clip · 5 fps · 20 frame (`0-19`) · rộng 1280 px |
 
-> **Đọc trước khi làm:** Cả nhóm đọc bản này, làm ba frame pilot ở mục 5 rồi thống nhất v0. Sau đó mỗi người review overlap trên bản riêng.
+> **Đọc trước khi làm:** Cả nhóm đọc bản này, làm ba frame pilot ở mục 5 rồi thống nhất v0. Sau đó mỗi người review 2 overlap clip trên task riêng.
 >
-> **Nguồn và trạng thái:** Căn cứ mục 3, Task 1-3 và mục 7 của `Lab_Day_20.html`. File lab yêu cầu chọn 4-5 lớp từ Road v2.0 nhưng không kèm toàn văn Road v2.0. Các cách vẽ chi tiết bên dưới là **quy ước v0 đề xuất của nhóm**, cần đối chiếu Road v2.0 khi có; chưa phải bản coach đã duyệt.
+> **Nguồn và trạng thái:** Căn cứ mục 3, Task 1-3 và mục 7 của `Downloads/Lab_Day_20.html`. File lab yêu cầu chọn 4-5 lớp từ Road v2.0 nhưng không kèm toàn văn Road v2.0. Các cách vẽ chi tiết bên dưới là **quy ước v0 đề xuất của nhóm**, cần đối chiếu Road v2.0 khi có; chưa phải bản coach đã duyệt.
 
 [Bản PDF một trang](guideline_v0.pdf) · [Checklist review CVAT](review_checklist_van.md)
 
@@ -18,7 +18,8 @@
 
 Chọn năm lớp: `lane`, `drivable`, `traffic_light`, `traffic_sign`, `crosswalk`.
 
-- **Không gán:** xe và người.
+- **Không gán:** xe và người; chữ giờ/tốc độ/GPS in trên hình, nắp capo, vết bẩn trên kính.
+- Vùng không gán cụ thể của từng clip phải ghi trong `sources.csv.note`; phần tử bị các vùng này che không được suy đoán hoặc vẽ xuyên qua.
 - **Không nhận thành phần tử đường:** bóng cây, mép bóng và watermark.
 - **Lý do chọn:** `lane`/`drivable` phục vụ các clip vạch trắng, vàng; `crosswalk`/đèn/biển phục vụ giao lộ overlap. Năm lớp bao phủ polyline, polygon và box để kiểm tra hình học, thuộc tính, ID.
 - Không khẳng định đủ năm lớp trong mọi clip.
@@ -89,7 +90,7 @@ Bắt đầu ở frame đầu nhận diện đủ lớp và hình học. Không 
 
 Đặt `outside` tại frame đầu phần tử không còn hiện diện. Kiểm tra frame sau để nhãn không tự xuất hiện lại từ pre-label.
 
-Nếu còn thấy ở frame `49`, giữ tới hết clip; không tạo frame `50`.
+Nếu còn thấy ở frame `19`, giữ tới hết clip; không tạo frame `20`.
 
 ### Quy tắc 5 - Nhất quán theo thời gian
 
@@ -105,7 +106,7 @@ Nếu còn thấy ở frame `49`, giữ tới hết clip; không tạo frame `50
 | Giới hạn đã biết | Việc cần làm |
 | --- | --- |
 | YOLOP có thể nhầm curb/bóng và chia lane | Xóa nhãn sai, sửa hình học, kiểm tra ID |
-| YOLO chỉ hỗ trợ đèn và STOP | Bổ sung các biển bị bỏ sót |
+| YOLO COCO chỉ hỗ trợ đèn và STOP | Bổ sung các biển bị bỏ sót |
 | Chưa có pre-label crosswalk | Vẽ bổ sung polygon |
 | `lane.style` / `lane.color` còn `unknown` | Điền giá trị khi đủ bằng chứng; ca mơ hồ ghi log |
 | Biển quá mờ để phân nhóm | Ghi log; không dùng `other` để thay việc chưa phân loại được |
@@ -117,26 +118,24 @@ Nếu còn thấy ở frame `49`, giữ tới hết clip; không tạo frame `50
 
 | Người | Clip và frame | Điểm cần kiểm tra |
 | --- | --- | --- |
-| Vũ | `clip_01_overlap` - `f00` | Biên crosswalk bị che |
-| Văn | `clip_04_van` - `f25` | Vạch hay bóng/curb |
-| Minh | `clip_05_van` - `f25` | Vạch vàng đôi |
+| Vũ | Overlap 1, `f00` sau khi chốt nguồn | Biên vùng bị che |
+| Văn | Overlap 2, `f10` sau khi chốt nguồn | Vạch mờ hoặc xe máy che |
+| Minh | Clip riêng hợp lệ, `f19` | Thuộc tính và vùng không gán |
 
 Mỗi người ghi **clip/frame, lựa chọn, lý do** vào log. Đối chiếu thêm quy ước `drivable` và box cụm đèn với Road v2.0 khi có.
 
 ## 6. Đóng băng v0, cập nhật v1 và lưu file
 
 1. Thống nhất và đóng băng v0 sau pilot.
-2. Mỗi người làm overlap trên bản riêng; không xem/trao đổi bài nhau trước triage.
+2. Mỗi người làm **cả 2 overlap clip** trên task riêng; không xem/trao đổi bài nhau trước triage.
 3. Sau v0, mọi thay đổi quy tắc đi qua form có bằng chứng, quy tắc cũ/mới và ảnh hưởng.
 4. Chỉ cập nhật v1 sau coach **Approve**; changelog phải trỏ `cr_id`.
 5. Chưa có form duyệt thì chưa có v1.
 
-Mẫu tên bản sửa:
+Mẫu tên bản sửa: `3kings_c01_van.xml`, `3kings_c02_van.xml` (hai overlap); clip riêng theo mã đã phân công. Frame XML là 0-19 tương ứng JPG 001-020.
 
-```text
-3kings_clip01_van.xml
-3kings_clip01_vu.xml
-3kings_clip01_minh.xml
-3kings_clip04_van.xml
-3kings_clip05_van.xml
-```
+## 7. Kiểm dữ liệu và phiên bản nguồn
+
+Theo [yêu cầu mới](lab_version.md), cần 10 video khác nhau và sources.csv hợp lệ trước CVAT. Ba task 50 frame cũ chỉ là bản tham khảo, không phải gói mới. Năm lớp và các quy ước hình học ở đây vẫn là đề xuất; chọn lớp/lý do cuối cùng sau khi xem contact sheet của đủ bộ clip.
+
+Triage phân loại A (người sai), B (quy tắc mơ hồ), C (ảnh khó), D (lỗi dữ liệu). Loại D ghi sources.csv.note và vùng không gán; không thay clip sau mốc 10:05 của buổi lab. Ảnh minh họa phải che mặt, biển số và GPS trước khi đưa vào slide/form/bảng chung.

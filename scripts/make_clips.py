@@ -1,4 +1,4 @@
-"""Cut, probe, and create contact sheets for 10s 5fps video clips using ffmpeg."""
+"""Legacy 10s-video helper. Corrected lab uses code/prepare_dataset.py (20 JPGs)."""
 
 from __future__ import annotations
 

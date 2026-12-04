@@ -1,53 +1,43 @@
-# K5-L2-Lab-Day20-3Kings-Road-SVM
+# 3Kings - Lab Day 20 Road/SVM
 
-Repository thực hành **Lab Ngày 20: Xưởng nhãn video Road/SVM** của nhóm **3Kings** (3 thành viên: **Vũ** - Nhóm trưởng, **Văn**, **Minh**).
+**Nguồn đúng: Downloads/Lab_Day_20.html. Các hướng dẫn 50 frame/clip và 150 frame/người trước đây theo nhầm file đã hết hiệu lực.**
 
-## Tài liệu để cả nhóm bắt đầu review
+## Quy cách hiện tại
 
-- **[Đọc guideline v0 trên GitHub](docs/guideline_v0.md)** - lớp nhãn, cách vẽ, quy tắc track và phân công pilot.
-- **[Mở PDF một trang](docs/guideline_v0.pdf)** - bản gọn để gửi nhóm hoặc in.
-- **[Checklist review CVAT](docs/review_checklist_van.md)** - các bước thực hiện và cách ghi số liệu thật.
+| Hạng mục | Yêu cầu |
+| --- | --- |
+| Nguồn | 10 video khác nhau; mỗi video chỉ lấy 1 đoạn |
+| Mỗi đoạn | 4 giây, 5 fps, 20 JPG rộng 1280 px |
+| Tổng | 200 frame; 2 overlap (40 frame) + 8 clip riêng (160 frame) |
+| Annotator | 80 frame ở nhóm 5 người; 100 ở nhóm 4 người; nhóm 3Kings 3 người cần chốt cách kiêm vai |
+| Bốn loại cảnh | Mỗi loại >=2: giao lộ có đèn, vạch rõ, hẻm/vạch mờ, nhiều biển |
+| CVAT | Task từ 20 JPG, mỗi overlap mỗi annotator một task; frame 0-19 |
+| Nộp nhãn | CVAT for video 1.1; không coi XML trợ lý AI sửa chung là gán độc lập |
 
-Guideline v0 hiện là bản đề xuất: cả nhóm đọc, làm pilot rồi thống nhất trước Round 1. Chưa có quyết định duyệt để phát hành v1.
+## Bắt đầu ở đây
 
-## Cấu trúc thư mục
+1. Đọc [yêu cầu mới và hiện trạng](docs/lab_version.md).
+2. Hoàn thiện [sources.csv](sources.csv) từ 10 nguồn thật; xem [ghi công](CREDITS.md). Dòng PENDING không đủ điều kiện lên CVAT.
+3. Chạy [code chuẩn bị dữ liệu](code/README.md): kiểm nguồn, xuất 20 JPG/clip, contact sheet; kiểm cấu trúc tự động không thay thế việc xác minh giấy phép thực tế.
+4. Đọc [guideline v0](docs/guideline_v0.md), [PDF một trang](docs/guideline_v0.pdf) và [checklist review](docs/review_checklist_van.md); làm pilot rồi thống nhất quy tắc.
+5. Gán độc lập cả 2 overlap rồi clip riêng; đo IAA, triage A-D, gửi form, cập nhật v1 sau coach duyệt, QA >=60 nhãn và QCD-25/26/27.
 
-- `scripts/`: Bộ 5 script Python (chỉ dùng thư viện chuẩn Python + `ffmpeg`) phục vụ cắt clip, đánh giá pre-label, đo đồng thuận (IAA), kiểm tra track QCV-21..24 và đối chiếu `team-gold` / ra quyết định Release-Hold-Rework.
-- `docs/`: Toàn bộ tài liệu guideline (`v0`, `v1`, `changelog`), báo cáo (`prelabel_report`, `iaa_report`), nhật ký (`edge_cases.csv`, `qc2_sheet.csv`), memo quyết định (`decision.md`) và dàn ý slide (`present_outline.md`).
-- `cvat_export/`: Chứa các file export định dạng **CVAT for video 1.1 (`.xml`)** của từng annotator và `team-gold`.
-- `data/`: Thư mục chứa video thô và clip đã cắt (`*.mp4` được ignore bởi `.gitignore`, không push lên GitHub).
+## Hiện trạng thực tế
 
-## Kiểm tra nhanh bộ script
+Chưa xác minh đủ 10 video độc lập/nguồn/đoạn cắt. Ba task CVAT cũ là 50 frame theo file nhầm, giữ để tham khảo; chưa tính vào gói mới và chưa thay/xóa. Chưa có pilot, IAA, QC hay form duyệt thật theo bộ mới.
 
-Chạy tự kiểm tra (`--selftest`) cho toàn bộ 5 script:
+Các mẫu báo cáo trong docs/ đã cập nhật yêu cầu mới. Không đăng video/JPG có mặt, biển số hoặc GPS lên repo; dữ liệu lưu ở Drive lớp/nhóm. Ảnh vào slide/form/bảng chung phải che thông tin cá nhân.
+
+## Gói nộp
+
+sources.csv; frames/ (10x20); contact_sheet.jpg; guideline_v0.pdf và guideline_v1.pdf; changelog.md; cvat_export/; prelabel_report.md; iaa_report.md; edge_cases.csv; form ID; qc2_sheet.csv; decision.md; present.pdf; code/.
+
+## Kiểm tra code
 
 ```bash
-python scripts/make_clips.py --selftest
-python scripts/prelabel_acceptance.py --selftest
-python scripts/iaa_video.py --selftest
-python scripts/check_tracks.py --selftest
-python scripts/gold_compare.py --selftest
+python3 code/prepare_dataset.py selftest
+python3 code/prepare_dataset.py check
+python3 scripts/check_tracks.py --file cvat_export/3kings_c01_van.xml --frames 20
 ```
 
-## Quy trình sử dụng nhanh
-
-1. **Cắt 10 clip chuẩn (10s, 5 fps, 1280px):**
-   ```bash
-   python scripts/make_clips.py cut --input data/raw/video.mp4 --start 00:01:25 --output data/clips/clip_01_overlap.mp4
-   ```
-2. **Đo pre-label acceptance (Task 2):**
-   ```bash
-   python scripts/prelabel_acceptance.py --pre cvat_export/clip01_pre.xml --edited cvat_export/3kings_clip01_van.xml --max-tracks 10
-   ```
-3. **Đo đồng thuận IAA v0 / v1 (Task 4 & Task 6):**
-   ```bash
-   python scripts/iaa_video.py --files cvat_export/3kings_clip01_vu.xml cvat_export/3kings_clip01_van.xml cvat_export/3kings_clip01_minh.xml
-   ```
-4. **Kiểm tra tự động QCV-21..24 (Task 6):**
-   ```bash
-   python scripts/check_tracks.py --file cvat_export/3kings_clip04_van.xml
-   ```
-5. **So với `team-gold` & quyết định Release/Hold/Rework (Task 6):**
-   ```bash
-   python scripts/gold_compare.py --gold cvat_export/3kings_clip01_team_gold.xml --files cvat_export/3kings_clip01_vu.xml cvat_export/3kings_clip01_van.xml cvat_export/3kings_clip01_minh.xml --qc docs/qc2_sheet.csv
-   ```
+Các script đo XML sẵn trong scripts/ do nhóm chuẩn bị, không phải code lớp phát. Đặt bản dùng để nộp dưới code/. Pipeline/nhãn cũ 50 frame được giữ để tham khảo; không dùng số liệu đó thay số liệu trên gói mới.

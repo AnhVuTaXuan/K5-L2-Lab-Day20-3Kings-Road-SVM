@@ -6,6 +6,7 @@
 *.webm
 data/raw/
 data/clips/
+data/models/
 
 # Python
 __pycache__/
@@ -19,3 +20,11 @@ venv/
 Thumbs.db
 .vscode/
 .idea/
+
+# Private lab data and local review artifacts
+raw/
+frames/
+data/review/
+tmp/
+contact_sheet*.jpg
+*_contact_sheet.jpg

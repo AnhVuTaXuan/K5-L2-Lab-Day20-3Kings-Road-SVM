@@ -1,9 +1,8 @@
-# Changelog Guideline (v0 → v1)
+# Changelog
 
-> Mọi thay đổi quy tắc đều phải trỏ tới ID Form đề xuất (`cr_id`) đã được Coach duyệt trên Google Sheet lớp.
+04/12/2026: sửa căn cứ yêu cầu do người dùng cung cấp nhầm file. Chuyển sang Downloads/Lab_Day_20.html: 20 frame/clip, 2 overlap, 10 video khác nhau; thêm vùng không gán, nguồn và QCD. Đây là sửa căn cứ chuẩn bị, không phải một form được coach duyệt.
 
-| Phiên bản | Form ID (`cr_id`) | Mục thay đổi | Nội dung trước (v0) | Nội dung sau (v1) | Trạng thái duyệt |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| v1.0 | `CR-3Kings-01` | *(Ví dụ: Ngưỡng `occluded`)* | *(Điền)* | *(Điền)* | Approve |
-| v1.0 | `CR-3Kings-02` | *(Ví dụ: Biển báo xa/mờ)* | *(Điền)* | *(Điền)* | Approve / Need info |
-| v1.0 | `CR-3Kings-03` | *(Ví dụ: Biên `drivable`)* | *(Điền)* | *(Điền)* | Approve / Reject |
+Chưa có v1/Approve thật. Chỉ thêm dòng dưới đây sau khi có quyết định coach; không coi mẫu là kết quả.
+
+| Phiên bản | cr_id | Quy tắc trước | Quy tắc sau | Quyết định coach |
+| --- | --- | --- | --- | --- |

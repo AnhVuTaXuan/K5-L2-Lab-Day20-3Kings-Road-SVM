@@ -1,7 +1,7 @@
 # Báo cáo Đo đồng thuận IAA (v0 → v1) — Nhóm 3Kings
 
-- **Clip đo đồng thuận:** `clip_01_overlap.mp4` (50 frames)
-- **Annotator tham gia:** Vũ, Văn, Minh (gán độc lập, chạy bằng `python scripts/iaa_video.py`)
+- **Clip đo đồng thuận:** 2 overlap clip, mỗi clip 20 frame; chưa chốt mã clip/nguồn
+- **Annotator tham gia:** Chưa xác nhận đã gán độc lập; dùng `python scripts/iaa_video.py`)
 
 ## 1. Bảng so sánh chỉ số v0 (Round 1) và v1 (Round 2)
 
@@ -23,3 +23,5 @@
 1. *(Điền lớp/thuộc tính có F1 hoặc kappa thấp nhất + nguyên nhân sơ bộ)*
 2. *(Điền điểm thứ 2)*
 3. *(Điền điểm thứ 3)*
+
+Báo cáo riêng từng overlap và loại cảnh, so v0/v1 trên cùng dữ liệu. Nếu tính tay: 10 frame cách đều, 5 frame mỗi overlap. Nhãn trợ lý AI sửa chung không thay thế các bản annotator độc lập.
