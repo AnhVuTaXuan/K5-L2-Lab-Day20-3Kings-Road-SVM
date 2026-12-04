@@ -1,7 +1,7 @@
 # Báo cáo Đo đồng thuận IAA (v0 → v1) — Nhóm 3Kings
 
 - **Clip đo đồng thuận:** `c01` & `c02` (2 overlap clip · 40 frames: `3kings_c01_001..020.jpg`, `3kings_c02_001..020.jpg`)
-- **Annotator tham gia:** Vũ, Văn, Minh (Round 1 `cvat_export/`, Round 2 `cvat_export/round2/`, chạy bằng `python scripts/iaa_video.py`)
+- **Annotator tham gia:** Vũ, Văn, Minh (Round 1 `cvat_export/round1/`, Round 2 `cvat_export/round2/`, `team-gold` tại `cvat_export/team_gold/`, chạy bằng `python scripts/iaa_video.py`)
 
 ## 1. Bảng so sánh chỉ số v0 (Round 1) và v1 (Round 2)
 
