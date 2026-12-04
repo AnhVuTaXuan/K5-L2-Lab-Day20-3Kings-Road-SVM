@@ -1,25 +1,142 @@
-# Guideline Gán Nhãn Video Road/SVM — Phiên bản v0 (Nhóm 3Kings)
+# Guideline gán nhãn video Road/SVM - Nhóm 3Kings
 
-## 1. Phạm vi & 5 lớp cốt lõi (chọn từ Road v2.0)
-Nhóm chọn **5 lớp cốt lõi** xuất hiện nhiều nhất trong 10 clip dashcam và bao phủ đủ 3 loại hình học (box, polyline, polygon):
-1. `lane` *(polyline)* — thuộc tính: `style` (`solid` / `dashed`), `color` (`white` / `yellow`).
-2. `drivable` *(polygon)* — vùng mặt đường xe có thể di chuyển an toàn.
-3. `traffic_light` *(box)* — thuộc tính: `color` (`red` / `yellow` / `green` / `off` / `unknown`).
-4. `traffic_sign` *(box)* — thuộc tính: `group` (`prohibitory` / `danger` / `mandatory` / `guide` / `other`).
-5. `crosswalk` *(polygon)* — vạch đi bộ qua đường.
+| Thông tin | Nội dung |
+| --- | --- |
+| Phiên bản | **v0 - bản đề xuất để thống nhất trước Round 1** |
+| Ngày | 04/12/2026 |
+| Thành viên | Vũ, Văn, Minh |
+| Phạm vi hiện tại | `clip_01_overlap`, `clip_04_van`, `clip_05_van` |
+| Dữ liệu | 10 giây/clip · 5 fps · 50 frame (`0-49`) · rộng 1280 px |
 
-> **Lưu ý bắt buộc:** Không gán xe máy, ô tô, xe tải, bus, người đi bộ, người đi xe đạp.
+> **Đọc trước khi làm:** Cả nhóm đọc bản này, làm ba frame pilot ở mục 5 rồi thống nhất v0. Sau đó mỗi người review overlap trên bản riêng.
+>
+> **Nguồn và trạng thái:** Căn cứ mục 3, Task 1-3 và mục 7 của `Lab_Day_20.html`. File lab yêu cầu chọn 4-5 lớp từ Road v2.0 nhưng không kèm toàn văn Road v2.0. Các cách vẽ chi tiết bên dưới là **quy ước v0 đề xuất của nhóm**, cần đối chiếu Road v2.0 khi có; chưa phải bản coach đã duyệt.
 
-**Lý do chọn 5 lớp:** Tập trung vào 5 lớp phổ biến giúp giữ đồng thuận cao trong 35 phút Round 1, tránh phân tán vào các lớp hiếm (như `road_text`), đồng thời kiểm chứng được lỗi video đặc trưng (ID switch trên `lane`, flicker trên `traffic_light`).
+[Bản PDF một trang](guideline_v0.pdf) · [Checklist review CVAT](review_checklist_van.md)
 
-## 2. Năm quy tắc cốt lõi cho chuỗi video (50 frames / clip)
-1. **Giữ nguyên Track ID:** Mỗi vật thể mang 1 ID duy nhất từ lúc xuất hiện đến lúc ra khỏi khung hình; dùng chế độ Track + Interpolation của CVAT.
-2. **Xử lý che khuất (`occluded`):** Khi vật thể bị xe/cây che khuất, bật `occluded="1"` và giữ nguyên track. Nếu bị che `<= 5 frames` rồi xuất hiện lại ở đúng vị trí dự kiến thì nối tiếp cùng ID; nếu mất dấu `> 5 frames` thì đóng track cũ (`outside="1"`) và mở track mới khi xuất hiện lại.
-3. **Khi nào kết thúc track:** Khi vật thể đi hoàn toàn ra khỏi khung hình (đặt `outside="1"` tại frame biến mất) hoặc bị che quá ngưỡng quy định.
-4. **Khi nào bắt đầu track mới:** Khi vật thể bắt đầu nhìn thấy rõ hình dạng tối thiểu (>= 15 px đối với box, >= 2 điểm rõ ràng đối với polyline).
-5. **Đổi thuộc tính theo thời gian:** Chỉ thay đổi thuộc tính (ví dụ `traffic_light.color` từ `red` sang `green`) tại đúng frame xảy ra chuyển đổi thật; không đổi qua lại giữa các frame liền kề (tránh flicker).
+## 1. Phạm vi gán nhãn
 
-## 3. Danh sách ca chưa rõ (Cập nhật sau 3 frame pilot)
-- *(Điền ca 1...)*
-- *(Điền ca 2...)*
-- *(Điền ca 3...)*
+Chọn năm lớp: `lane`, `drivable`, `traffic_light`, `traffic_sign`, `crosswalk`.
+
+- **Không gán:** xe và người.
+- **Không nhận thành phần tử đường:** bóng cây, mép bóng và watermark.
+- **Lý do chọn:** `lane`/`drivable` phục vụ các clip vạch trắng, vàng; `crosswalk`/đèn/biển phục vụ giao lộ overlap. Năm lớp bao phủ polyline, polygon và box để kiểm tra hình học, thuộc tính, ID.
+- Không khẳng định đủ năm lớp trong mọi clip.
+
+## 2. Vẽ gì và điền thuộc tính nào?
+
+| Nhãn | Hình học | Thuộc tính cần review |
+| --- | --- | --- |
+| `lane` | Polyline | `style`: `solid` / `dashed`; `color`: `white` / `yellow` |
+| `drivable` | Polygon | Không có |
+| `traffic_light` | Box | `color`: `red` / `yellow` / `green` / `off` / `unknown` |
+| `traffic_sign` | Box | `group`: `prohibitory` / `danger` / `mandatory` / `guide` / `other` |
+| `crosswalk` | Polygon | Không có |
+
+### Làn đường - `lane`
+
+Vẽ polyline giữa nét sơn. Một ranh giới làn dùng một track, **không tách từng đoạn sơn đứt**. Vạch đôi dùng hai polyline.
+
+### Vùng lái - `drivable`
+
+Vẽ polygon vùng mặt đường phía xe camera có thể đi tới về hình học, theo mép đường/dải phân cách.
+
+- Không khoét lỗ theo xe đang chạy.
+- Đèn đỏ không làm vùng đường mất đi.
+- Phần bị che chỉ nối khi đủ bằng chứng.
+
+### Đèn tín hiệu - `traffic_light`
+
+Box ôm một cụm đèn tín hiệu nhìn thấy, không gồm cột. Một cụm dùng một track.
+
+### Biển báo - `traffic_sign`
+
+Box ôm mặt một biển báo, không gồm cột. Mỗi mặt biển dùng một track.
+
+### Vạch người đi bộ - `crosswalk`
+
+Polygon bao toàn bộ một cụm vạch sang đường, gồm khoảng trống giữa các sọc. **Không tách mỗi sọc thành track.**
+
+## 3. Năm quy tắc video
+
+### Quy tắc 1 - Giữ ID
+
+Cùng phần tử giữ cùng ID trong clip dù vị trí/kích thước đổi.
+
+- Chỉ **Merge** khi chắc cùng đối tượng.
+- Không nối hai vạch hoặc hai cụm đèn khác nhau.
+- Số ID giữa các annotator không cần trùng nhau.
+
+### Quy tắc 2 - Che khuất
+
+- Còn thấy một phần: bật `occluded`, sửa hình học theo bằng chứng.
+- Mất hoàn toàn và không xác định được hình học: đặt `outside` ở frame đầu mất.
+- Khi thấy lại: chỉ nối ID nếu chắc chắn; ca không chắc tạo track mới và ghi log.
+
+**Không áp mốc 5 frame của tracker thành luật gán nhãn.**
+
+### Quy tắc 3 - Bắt đầu track
+
+Bắt đầu ở frame đầu nhận diện đủ lớp và hình học. Không đoán vật thể xa/mờ, không tự đặt ngưỡng 15 px.
+
+| Hình học | Điều kiện tối thiểu |
+| --- | --- |
+| Polyline | Ít nhất 2 điểm |
+| Polygon | Ít nhất 3 điểm |
+| Box | Diện tích dương |
+
+### Quy tắc 4 - Kết thúc track
+
+Đặt `outside` tại frame đầu phần tử không còn hiện diện. Kiểm tra frame sau để nhãn không tự xuất hiện lại từ pre-label.
+
+Nếu còn thấy ở frame `49`, giữ tới hết clip; không tạo frame `50`.
+
+### Quy tắc 5 - Nhất quán theo thời gian
+
+- Chỉ đổi thuộc tính khi bằng chứng đổi thật.
+- Đèn đổi màu vẫn giữ ID, không flicker.
+- `off` chỉ khi thấy đèn tắt; không rõ màu dùng `unknown`.
+- Giữ thứ tự đỉnh nhất quán, kiểm tra mọi frame sau nội suy.
+
+## 4. Review pre-label
+
+**Giữ nguyên XML pre-label gốc.** Lưu bản đã sửa bằng tên khác.
+
+| Giới hạn đã biết | Việc cần làm |
+| --- | --- |
+| YOLOP có thể nhầm curb/bóng và chia lane | Xóa nhãn sai, sửa hình học, kiểm tra ID |
+| YOLO chỉ hỗ trợ đèn và STOP | Bổ sung các biển bị bỏ sót |
+| Chưa có pre-label crosswalk | Vẽ bổ sung polygon |
+| `lane.style` / `lane.color` còn `unknown` | Điền giá trị khi đủ bằng chứng; ca mơ hồ ghi log |
+| Biển quá mờ để phân nhóm | Ghi log; không dùng `other` để thay việc chưa phân loại được |
+| Có keyframe ở mỗi frame | Sửa một frame phải kiểm lại các frame sau |
+
+## 5. Pilot trước khi đóng băng v0
+
+**Chưa thực hiện pilot.** Bảng này là phân công đề xuất, chưa phải bất đồng hoặc số liệu thật.
+
+| Người | Clip và frame | Điểm cần kiểm tra |
+| --- | --- | --- |
+| Vũ | `clip_01_overlap` - `f00` | Biên crosswalk bị che |
+| Văn | `clip_04_van` - `f25` | Vạch hay bóng/curb |
+| Minh | `clip_05_van` - `f25` | Vạch vàng đôi |
+
+Mỗi người ghi **clip/frame, lựa chọn, lý do** vào log. Đối chiếu thêm quy ước `drivable` và box cụm đèn với Road v2.0 khi có.
+
+## 6. Đóng băng v0, cập nhật v1 và lưu file
+
+1. Thống nhất và đóng băng v0 sau pilot.
+2. Mỗi người làm overlap trên bản riêng; không xem/trao đổi bài nhau trước triage.
+3. Sau v0, mọi thay đổi quy tắc đi qua form có bằng chứng, quy tắc cũ/mới và ảnh hưởng.
+4. Chỉ cập nhật v1 sau coach **Approve**; changelog phải trỏ `cr_id`.
+5. Chưa có form duyệt thì chưa có v1.
+
+Mẫu tên bản sửa:
+
+```text
+3kings_clip01_van.xml
+3kings_clip01_vu.xml
+3kings_clip01_minh.xml
+3kings_clip04_van.xml
+3kings_clip05_van.xml
+```

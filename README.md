@@ -2,6 +2,14 @@
 
 Repository thực hành **Lab Ngày 20: Xưởng nhãn video Road/SVM** của nhóm **3Kings** (3 thành viên: **Vũ** - Nhóm trưởng, **Văn**, **Minh**).
 
+## Tài liệu để cả nhóm bắt đầu review
+
+- **[Đọc guideline v0 trên GitHub](docs/guideline_v0.md)** - lớp nhãn, cách vẽ, quy tắc track và phân công pilot.
+- **[Mở PDF một trang](docs/guideline_v0.pdf)** - bản gọn để gửi nhóm hoặc in.
+- **[Checklist review CVAT](docs/review_checklist_van.md)** - các bước thực hiện và cách ghi số liệu thật.
+
+Guideline v0 hiện là bản đề xuất: cả nhóm đọc, làm pilot rồi thống nhất trước Round 1. Chưa có quyết định duyệt để phát hành v1.
+
 ## Cấu trúc thư mục
 
 - `scripts/`: Bộ 5 script Python (chỉ dùng thư viện chuẩn Python + `ffmpeg`) phục vụ cắt clip, đánh giá pre-label, đo đồng thuận (IAA), kiểm tra track QCV-21..24 và đối chiếu `team-gold` / ra quyết định Release-Hold-Rework.
