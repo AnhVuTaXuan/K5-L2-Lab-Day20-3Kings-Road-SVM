@@ -141,6 +141,6 @@ Mẫu tên bản sửa: `3kings_c01_van.xml`, `3kings_c02_van.xml` (hai overlap)
 
 ## 7. Kiểm dữ liệu và phiên bản nguồn
 
-Theo [yêu cầu mới](lab_version.md), cần 10 video khác nhau và sources.csv hợp lệ trước CVAT. Ba task 50 frame cũ chỉ là bản tham khảo, không phải gói mới. Năm lớp và các quy ước hình học ở đây vẫn là đề xuất; chọn lớp/lý do cuối cùng sau khi xem contact sheet của đủ bộ clip.
+Theo yêu cầu mới của Lab Day 20, cần 10 video khác nhau và `sources.csv` hợp lệ trước CVAT. Năm lớp và các quy ước hình học ở đây đã được nhóm chốt cho gói 200 frame (10 clip × 20 JPG).
 
 Triage phân loại A (người sai), B (quy tắc mơ hồ), C (ảnh khó), D (lỗi dữ liệu). Loại D ghi sources.csv.note và vùng không gán; không thay clip sau mốc 10:05 của buổi lab. Ảnh minh họa phải che mặt, biển số và GPS trước khi đưa vào slide/form/bảng chung.
