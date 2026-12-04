@@ -8,8 +8,8 @@
 - **3 điểm model bỏ sót/sai chính:** (1) Không tách `lane` & `crosswalk`; (2) Nhận nhầm bảng hiệu/logo *VietinBank* thành `traffic_sign`; (3) Khoét lõm `drivable` theo xe máy & đứt ID (`10` cặp `QCV-21`).
 
 ## Slide 2: Quy trình & Phân vai (Đổi vai Round 1 ↔ Round 2)
-- **Round 1:** Vũ (Data Lead + Annotator `c01, c02, c03–c05, c08`) | Văn (Guideline Owner + Annotator `c01, c02, c05–c07`) | Minh (Pre-label/Reviewer + Annotator `c01, c02, c09–c10`).
-- **Round 2:** Vũ (Reviewer / QA Lead: QC2, `QCD-25..27`, `decision.md`) | Văn (Annotator v1 + Slide Lead) | Minh (Guideline Owner: `guideline_v1`, `changelog`, IAA v1).
+- **Round 1:** Tạ Xuân Anh Vũ (`2A202603173`, Data Lead + Annotator `c01, c02, c03–c05, c08`) | Trần Anh Văn (`2A202603058`, Guideline Owner + Annotator `c01, c02, c05–c07`) | Đinh Hữu Minh (`2A202603129`, Pre-label/Reviewer + Annotator `c01, c02, c09–c10`).
+- **Round 2:** Tạ Xuân Anh Vũ (Reviewer / QA Lead: QC2, `QCD-25..27`, `decision.md`) | Trần Anh Văn (Annotator v1 + Slide Lead) | Đinh Hữu Minh (Guideline Owner: `guideline_v1`, `changelog`, IAA v1).
 
 ## Slide 3: Đồng thuận `v0 → v1` (2 overlap clip `c01`, `c02` = 40 frame)
 - **Mean Pairwise F1:** `c01`: `0.528 → 1.000` (`+0.472`) | `c02`: `0.348 → 1.000` (`+0.652`).

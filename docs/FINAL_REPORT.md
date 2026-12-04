@@ -1,6 +1,9 @@
 # Báo cáo Tổng kết Dự án Lab Day 20: Xưởng nhãn Video Road/SVM — Nhóm 3Kings
 
-- **Nhóm thực hiện:** 3Kings (**Vũ**, **Văn**, **Minh**)
+- **Nhóm thực hiện:** 3Kings
+  - **Tạ Xuân Anh Vũ** — MSV: `2A202603173`
+  - **Trần Anh Văn** — MSV: `2A202603058`
+  - **Đinh Hữu Minh** — MSV: `2A202603129`
 - **Ngày hoàn thành:** 04/12/2026
 - **Quyết định QA cuối cùng:** **`RELEASE`** ([docs/decision.md](decision.md))
 

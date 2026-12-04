@@ -1,6 +1,6 @@
 # 3Kings — Lab Day 20 Road/SVM
 
-Dự án gán nhãn video giao thông Việt Nam (**nhóm 3Kings: Vũ, Văn, Minh**) theo đúng quy cách Lab Day 20: **10 video Creative Commons (CC BY) khác nhau → 10 clip × 20 ảnh JPG (`1280×720`, `5 fps`, `4s/clip`, tổng 200 frame)**.
+Dự án gán nhãn video giao thông Việt Nam (**nhóm 3Kings**: **Tạ Xuân Anh Vũ** `2A202603173`, **Trần Anh Văn** `2A202603058`, **Đinh Hữu Minh** `2A202603129`) theo đúng quy cách Lab Day 20: **10 video Creative Commons (CC BY) khác nhau → 10 clip × 20 ảnh JPG (`1280×720`, `5 fps`, `4s/clip`, tổng 200 frame)**.
 
 ## Tóm tắt kết quả đạt được (Số liệu kiểm tra thực tế)
 
