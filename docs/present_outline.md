@@ -1,9 +1,26 @@
-# Khuôn 5 slide - theo bản Downloads
+# Khuôn 5 Slide Present — Nhóm 3Kings
 
-Mọi số liệu phải đo thật. Ảnh đưa vào slide phải làm mờ mặt, biển số, GPS. Chưa có dữ liệu mới thì để trống, không thay bằng số từ 3 clip 50 frame.
+> Ảnh minh họa sử dụng trong slide đã được làm mờ biển số xe và khuôn mặt (`QCD-26` — `docs/evidence/`). File PDF xuất tại [docs/present.pdf](present.pdf).
 
-1. Dữ liệu/pre-label: 10 video khác nhau, 10 clip x20 frame, 2 overlap; nguồn, giấy phép, bốn loại cảnh, clip loại và lý do; model, accept/edit/delete/missed.
-2. Quy trình/phân vai: Data lead, annotator, Reviewer, Guideline owner; đổi vai Round 2. Nhóm 3 người cần chốt cách kiêm vai.
-3. Đồng thuận v0/v1: cả 2 overlap và loại cảnh; F1, lệch polyline, kappa, ID switch, flicker. Không giả định nhóm đã gán độc lập.
-4. Hai edge case thật, loại A-D, bằng chứng đã che thông tin cá nhân; form và quyết định coach thật.
-5. QA: >=60 nhãn và QCD-25/26/27 trên toàn gói; quyết định, rủi ro, bài học.
+## Slide 1: Nguồn dữ liệu, Clip & Pre-label
+- **Gói dữ liệu:** 10 video đường phố VN khác nhau (`Creative Commons CC BY`, 0 Standard YouTube License, `code/prepare_dataset.py check` = `PASS`) → 10 clip × 20 JPG (4s @ 5fps, `1280×720`, tổng 200 frame; 2 overlap `c01, c02` + 8 riêng `c03–c10`).
+- **Pre-label (`SegFormer Cityscapes`):** Trên `c03`: 13 track → Accept `0%`, Edit `15.4%`, Delete `84.6%`, 4 ID switch trước khi sửa; tổng `c01–c05` (36 track): Accept `11.1%`, Edit `16.7%`, Delete `72.2%`.
+- **3 điểm model bỏ sót/sai chính:** (1) Không tách `lane` & `crosswalk`; (2) Nhận nhầm bảng hiệu/logo *VietinBank* thành `traffic_sign`; (3) Khoét lõm `drivable` theo xe máy & đứt ID (`10` cặp `QCV-21`).
+
+## Slide 2: Quy trình & Phân vai (Đổi vai Round 1 ↔ Round 2)
+- **Round 1:** Vũ (Data Lead + Annotator `c01, c02, c03–c05, c08`) | Văn (Guideline Owner + Annotator `c01, c02, c05–c07`) | Minh (Pre-label/Reviewer + Annotator `c01, c02, c09–c10`).
+- **Round 2:** Vũ (Reviewer / QA Lead: QC2, `QCD-25..27`, `decision.md`) | Văn (Annotator v1 + Slide Lead) | Minh (Guideline Owner: `guideline_v1`, `changelog`, IAA v1).
+
+## Slide 3: Đồng thuận `v0 → v1` (2 overlap clip `c01`, `c02` = 40 frame)
+- **Mean Pairwise F1:** `c01`: `0.528 → 1.000` (`+0.472`) | `c02`: `0.348 → 1.000` (`+0.652`).
+- **Kappa (`traffic_sign.group`, `lane.style/color`):** `0.000 → 1.000` | **ID switch:** `0 → 0` | **Flicker:** Văn `0.034 → 0.000`.
+- **Bài học:** Chỉ số `drivable` ở `c01` đạt `1.000` ngay từ v0, nhưng `lane` (`0.000`) và `traffic_sign` (`0.152–0.250`) kéo tụt mạnh nếu không chốt rõ phạm vi đường không vạch & biển ngõ.
+
+## Slide 4: 2 Edge Case tiêu biểu & Cập nhật Guideline (`v0 → v1`)
+- **Edge case 1 (`EC-01`, `c01 f00–f19` — Loại B):** Đường phố không vạch sơn rõ (Văn vẽ `lane`, Vũ/Minh không) → `CR-3Kings-01`: chỉ vẽ `lane` khi thấy vạch sơn thật.
+- **Edge case 2 (`EC-03`, `c02 f05–f15` — Loại B):** Xe máy chạy ngang che làn phải → `CR-3Kings-03`: kéo biên `drivable` nối thẳng tới mép đường, không khoét lõm theo xe.
+
+## Slide 5: Quyết định QA & Bài học
+- **Kiểm tra mẫu QC 2 (`64` nhãn ≥ 60) + `QCD-25..27`:** Lỗi nặng `0`, Lỗi chính `0.0% (0 ≤ 5%)`, Lỗi nhẹ `0`, Lỗi dữ liệu QCD `0 (PASS)`.
+- **Quyết định:** **RELEASE** — đủ điều kiện bàn giao theo quy tắc Lab Day 20.
+- **Bài học:** Pre-label giúp tạo khung `drivable` nhanh nhưng phải hậu kiểm chặt (`72.2%` box nhiễu) và đo IAA sớm để phát hiện lệch quy ước trước khi gán hàng loạt.

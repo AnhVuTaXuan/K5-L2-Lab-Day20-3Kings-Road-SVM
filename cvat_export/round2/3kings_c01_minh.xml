@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>3kings_c01_minh_r2</name>
+      <size>20</size>
+      <mode>interpolation</mode>
+    </task>
+  </meta>
+  <track id="0" label="drivable">
+    <box frame="0" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="478.0" xbr="1279.0" ybr="719.0" />
+    <box frame="1" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="476.0" xbr="1279.0" ybr="719.0" />
+    <box frame="2" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="476.0" xbr="1279.0" ybr="719.0" />
+    <box frame="3" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="474.0" xbr="1279.0" ybr="719.0" />
+    <box frame="4" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="474.0" xbr="1279.0" ybr="719.0" />
+    <box frame="5" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="475.0" xbr="1279.0" ybr="719.0" />
+    <box frame="6" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="475.0" xbr="1279.0" ybr="719.0" />
+    <box frame="7" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="474.0" xbr="1279.0" ybr="719.0" />
+    <box frame="8" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="473.0" xbr="1279.0" ybr="719.0" />
+    <box frame="9" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="473.0" xbr="1279.0" ybr="719.0" />
+    <box frame="10" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="473.0" xbr="1279.0" ybr="719.0" />
+    <box frame="11" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="473.0" xbr="1279.0" ybr="719.0" />
+    <box frame="12" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="473.0" xbr="1279.0" ybr="719.0" />
+    <box frame="13" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="473.0" xbr="1279.0" ybr="719.0" />
+    <box frame="14" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="473.0" xbr="1279.0" ybr="719.0" />
+    <box frame="15" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="473.0" xbr="1279.0" ybr="719.0" />
+    <box frame="16" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="473.0" xbr="1279.0" ybr="719.0" />
+    <box frame="17" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="473.0" xbr="1279.0" ybr="719.0" />
+    <box frame="18" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="473.0" xbr="1279.0" ybr="719.0" />
+    <box frame="19" outside="0" occluded="1" keyframe="1" xtl="0.0" ytl="473.0" xbr="1279.0" ybr="719.0" />
+  </track>
+  <track id="1" label="traffic_sign">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="850.0" ytl="363.0" xbr="898.0" ybr="408.0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="869.0" ytl="354.0" xbr="919.0" ybr="402.0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="887.0" ytl="344.0" xbr="939.0" ybr="394.0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="912.0" ytl="333.0" xbr="969.0" ybr="386.0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="943.0" ytl="315.0" xbr="1007.0" ybr="375.0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="980.0" ytl="294.0" xbr="1051.0" ybr="363.0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="1" xtl="1026.0" ytl="268.0" xbr="1108.0" ybr="348.0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="1089.0" ytl="236.0" xbr="1182.0" ybr="326.0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="1176.0" ytl="186.0" xbr="1277.0" ybr="293.0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+    <box frame="9" outside="1" occluded="0" keyframe="1" xtl="1176.0" ytl="186.0" xbr="1277.0" ybr="293.0">
+      <attribute name="group">prohibitory</attribute>
+    </box>
+  </track>
+  <track id="2" label="traffic_sign">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="984.0" ytl="355.0" xbr="1038.0" ybr="387.0">
+      <attribute name="group">guide</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="1017.0" ytl="342.0" xbr="1077.0" ybr="379.0">
+      <attribute name="group">guide</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="1059.0" ytl="329.0" xbr="1125.0" ybr="367.0">
+      <attribute name="group">guide</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="1106.0" ytl="313.0" xbr="1184.0" ybr="357.0">
+      <attribute name="group">guide</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="1170.0" ytl="289.0" xbr="1255.0" ybr="338.0">
+      <attribute name="group">guide</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="1262.0" ytl="261.0" xbr="1279.0" ybr="313.0">
+      <attribute name="group">guide</attribute>
+    </box>
+    <box frame="6" outside="1" occluded="0" keyframe="1" xtl="1262.0" ytl="261.0" xbr="1279.0" ybr="313.0">
+      <attribute name="group">guide</attribute>
+    </box>
+  </track>
+  <track id="3" label="traffic_sign">
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="665.0" ytl="431.0" xbr="681.0" ybr="446.0">
+      <attribute name="group">guide</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="666.2" ytl="431.0" xbr="682.2" ybr="446.0">
+      <attribute name="group">guide</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="667.5" ytl="431.0" xbr="683.5" ybr="446.0">
+      <attribute name="group">guide</attribute>
+    </box>
+    <box frame="10" outside="0" occluded="0" keyframe="1" xtl="668.8" ytl="431.0" xbr="684.8" ybr="446.0">
+      <attribute name="group">guide</attribute>
+    </box>
+    <box frame="11" outside="0" occluded="0" keyframe="1" xtl="670.0" ytl="431.0" xbr="686.0" ybr="446.0">
+      <attribute name="group">guide</attribute>
+    </box>
+    <box frame="12" outside="0" occluded="0" keyframe="1" xtl="670.0" ytl="430.5" xbr="686.2" ybr="445.8">
+      <attribute name="group">guide</attribute>
+    </box>
+    <box frame="13" outside="0" occluded="0" keyframe="1" xtl="670.0" ytl="430.0" xbr="686.5" ybr="445.5">
+      <attribute name="group">guide</attribute>
+    </box>
+    <box frame="14" outside="0" occluded="0" keyframe="1" xtl="670.0" ytl="429.5" xbr="686.8" ybr="445.2">
+      <attribute name="group">guide</attribute>
+    </box>
+    <box frame="15" outside="0" occluded="0" keyframe="1" xtl="670.0" ytl="429.0" xbr="687.0" ybr="445.0">
+      <attribute name="group">guide</attribute>
+    </box>
+    <box frame="16" outside="0" occluded="0" keyframe="1" xtl="670.0" ytl="428.2" xbr="687.0" ybr="444.8">
+      <attribute name="group">guide</attribute>
+    </box>
+    <box frame="17" outside="0" occluded="0" keyframe="1" xtl="670.0" ytl="427.5" xbr="687.0" ybr="444.5">
+      <attribute name="group">guide</attribute>
+    </box>
+    <box frame="18" outside="0" occluded="0" keyframe="1" xtl="670.0" ytl="426.8" xbr="687.0" ybr="444.2">
+      <attribute name="group">guide</attribute>
+    </box>
+    <box frame="19" outside="0" occluded="0" keyframe="1" xtl="670.0" ytl="426.0" xbr="687.0" ybr="444.0">
+      <attribute name="group">guide</attribute>
+    </box>
+  </track>
+</annotations>
