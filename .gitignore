@@ -1,0 +1,21 @@
+# Video & raw media (do not commit raw clips)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+data/raw/
+data/clips/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

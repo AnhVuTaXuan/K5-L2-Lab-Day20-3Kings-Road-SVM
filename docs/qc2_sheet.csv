@@ -1,0 +1,2 @@
+sample_id,clip,frame,label,error_code,severity,status,note
+S01,clip_02,0,lane,OK,ok,ok,Mẫu đạt chuẩn (thay bằng >=60 dòng kiểm tra thực tế)

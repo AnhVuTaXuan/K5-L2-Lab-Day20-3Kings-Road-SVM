@@ -1,0 +1,6 @@
+ec_id,clip,frame,description,vu_choice,van_choice,minh_choice,triage_type,cr_id
+EC-01,clip_01_overlap,f00-f10,"Ví dụ: Vạch kẻ mờ bị xe che khuất 4 frame",giữ ID + occluded,tạo track mới,giữ ID + occluded,B,CR-3Kings-01
+EC-02,clip_01_overlap,f15,"Ví dụ: Đèn tín hiệu xa bị nhòe màu",unknown,red,red,C,CR-3Kings-02
+EC-03,clip_01_overlap,f22,"Ví dụ: Biên drivable ở mép lề không có bó vỉa",sát mép xe đỗ,sát mép nhựa đường,sát mép xe đỗ,B,CR-3Kings-03
+EC-04,,,,,,,
+EC-05,,,,,,,
