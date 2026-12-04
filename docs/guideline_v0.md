@@ -2,11 +2,11 @@
 
 | Thông tin | Nội dung |
 | --- | --- |
-| Phiên bản | **v0 - bản đề xuất để thống nhất trước Round 1** |
+| Phiên bản | **v0 - bản chốt thống nhất cho Round 1** |
 | Ngày | 04/12/2026 |
 | Thành viên | Vũ, Văn, Minh |
-| Phạm vi hiện tại | `c01-c10` sau khi kiểm nguồn; chọn 2 overlap |
-| Dữ liệu | 4 giây/clip · 5 fps · 20 frame (`0-19`) · rộng 1280 px |
+| Phạm vi hiện tại | `c01`, `c02` (2 overlap) · `c03–c10` (8 clip riêng; 10 video CC BY × 20 JPG = 200 frame) |
+| Dữ liệu | 4 giây/clip · 5 fps · 20 frame (`0-19`, file `3kings_cXX_001..020.jpg`) · rộng 1280 px |
 
 > **Đọc trước khi làm:** Cả nhóm đọc bản này, làm ba frame pilot ở mục 5 rồi thống nhất v0. Sau đó mỗi người review 2 overlap clip trên task riêng.
 >
@@ -21,7 +21,7 @@ Chọn năm lớp: `lane`, `drivable`, `traffic_light`, `traffic_sign`, `crosswa
 - **Không gán:** xe và người; chữ giờ/tốc độ/GPS in trên hình, nắp capo, vết bẩn trên kính.
 - Vùng không gán cụ thể của từng clip phải ghi trong `sources.csv.note`; phần tử bị các vùng này che không được suy đoán hoặc vẽ xuyên qua.
 - **Không nhận thành phần tử đường:** bóng cây, mép bóng và watermark.
-- **Lý do chọn:** `lane`/`drivable` phục vụ các clip vạch trắng, vàng; `crosswalk`/đèn/biển phục vụ giao lộ overlap. Năm lớp bao phủ polyline, polygon và box để kiểm tra hình học, thuộc tính, ID.
+- **Lý do chọn:** Trong 10 clip đã chốt (`c01–c10`), có 6 clip ban ngày + 4 clip ban đêm (`c05, c06, c09, c10`), gồm đủ giao lộ có đèn (`c01, c03, c05, c09, c10`), đường vạch rõ (`c02, c03, c04, c07, c08`), vạch mờ/xe máy che (`c02, c06, c08, c10`) và nhiều biển báo (`c01, c04, c05, c07, c09`). Năm lớp này bao phủ đủ `polyline`, `polygon` và `box` để kiểm tra cả hình học, thuộc tính và giữ ID.
 - Không khẳng định đủ năm lớp trong mọi clip.
 
 ## 2. Vẽ gì và điền thuộc tính nào?
@@ -112,17 +112,15 @@ Nếu còn thấy ở frame `19`, giữ tới hết clip; không tạo frame `20
 | Biển quá mờ để phân nhóm | Ghi log; không dùng `other` để thay việc chưa phân loại được |
 | Có keyframe ở mỗi frame | Sửa một frame phải kiểm lại các frame sau |
 
-## 5. Pilot trước khi đóng băng v0
+## 5. Pilot 3 frame trước khi gán Round 1
 
-**Chưa thực hiện pilot.** Bảng này là phân công đề xuất, chưa phải bất đồng hoặc số liệu thật.
+Mỗi thành viên gán thử 1 frame trong CVAT theo v0, ghi **clip/frame, lựa chọn, lý do** vào `docs/edge_cases.csv` (ít nhất 3 dòng):
 
 | Người | Clip và frame | Điểm cần kiểm tra |
 | --- | --- | --- |
-| Vũ | Overlap 1, `f00` sau khi chốt nguồn | Biên vùng bị che |
-| Văn | Overlap 2, `f10` sau khi chốt nguồn | Vạch mờ hoặc xe máy che |
-| Minh | Clip riêng hợp lệ, `f19` | Thuộc tính và vùng không gán |
-
-Mỗi người ghi **clip/frame, lựa chọn, lý do** vào log. Đối chiếu thêm quy ước `drivable` và box cụm đèn với Road v2.0 khi có.
+| Vũ | `c01`, `f00` (`3kings_c01_001.jpg`) | Biển báo, vạch làn & biên vùng bị xe che |
+| Văn | `c02`, `f10` (`3kings_c02_011.jpg`) | Vạch mờ, dải phân cách & xe máy che |
+| Minh | `c03`, `f19` (`3kings_c03_020.jpg`) | Thuộc tính làn, đèn/biển & vùng không gán |
 
 ## 6. Đóng băng v0, cập nhật v1 và lưu file
 
