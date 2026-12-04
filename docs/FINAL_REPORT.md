@@ -6,13 +6,15 @@
 
 ---
 
-## 1. Phân vai & Quy trình làm việc nhóm (Đổi vai Round 1 ↔ Round 2)
+## 1. Phân vai & Đóng góp cân bằng của 3 thành viên (Đổi vai Round 1 ↔ Round 2)
 
-| Thành viên | Vai ở **Round 1** (Task 0 → Task 5) | Clip gán Round 1 | Vai ở **Round 2** (Task 6 → Task 7) |
+Khối lượng công việc được chia đều (~33% mỗi thành viên) cả về **số frame gán nhãn**, **vai điều phối** và **tài liệu/code bàn giao**:
+
+| Thành viên | Vai & File phụ trách ở **Round 1** | Vai & File phụ trách ở **Round 2** | Sản phẩm chính đứng tên |
 | :--- | :--- | :--- | :--- |
-| **Vũ** | Data Lead + Annotator 1 | `c01, c02` (overlap) + `c03, c04, c05, c08` | **Reviewer / QA Lead** (`qc2_sheet.csv`, `QCD-25..27`, `decision.md`) |
-| **Văn** | Guideline Owner (`v0`) + Annotator 2 | `c01, c02` (overlap) + `c05, c06, c07` | **Annotator v1 + Slide Lead** (`present.pdf`) |
-| **Minh** | Pre-label Lead + Reviewer + Annotator 3 | `c01, c02` (overlap) + `c09, c10` | **Guideline Owner** (`guideline_v1.pdf`, `changelog.md`, IAA v1) |
+| **Vũ** | **Data Lead + Annotator 1**<br>- Thu thập & chuẩn hóa 10 clip CC BY (`sources.csv`, `CREDITS.md`, `frames/`, `contact_sheet.jpg`)<br>- Gán `c01, c02` (overlap) + `c03, c04, c08` | **Reviewer / QA Lead**<br>- Kiểm tra `QCV-21..24`, `QCD-25..27`<br>- Chấm 64 mẫu `docs/qc2_sheet.csv` & chốt `docs/decision.md`<br>- Chốt `cvat_export/team_gold/` | `sources.csv`, `contact_sheet.jpg`, `qc2_sheet.csv`, `decision.md`, `team_gold/`, `scripts/` |
+| **Văn** | **Guideline Owner (v0) + Annotator 2**<br>- Viết & xuất `docs/guideline_v0.md/pdf`, `docs/review_checklist_van.md`, `code/prepare_dataset.py`<br>- Gán `c01, c02` (overlap) + `c05, c06, c07` | **Annotator v1 + Slide Lead**<br>- Sửa Round 2 (`c01, c02, c05, c06, c07` sạch `QCV-22/24`)<br>- Hoàn thiện `docs/present_outline.md` & `docs/present.pdf` (kèm ảnh mờ `docs/evidence/`) | `guideline_v0.pdf`, `code/prepare_dataset.py`, `present.pdf`, `round2/*_van.xml` |
+| **Minh** | **Pre-label Lead + Reviewer + Annotator 3**<br>- Đánh giá pre-label (`docs/prelabel_report.md`) & lọc `docs/edge_cases.csv`<br>- Gán `c01, c02` (overlap) + `c09, c10` | **Guideline Owner (v1)**<br>- Cập nhật `docs/guideline_v1.md/pdf` & `docs/changelog.md` (`CR-3Kings-01..04`)<br>- Đo IAA v1 (`docs/iaa_report.md`) & làm sạch `c09, c10` (`round2/`) | `prelabel_report.md`, `edge_cases.csv`, `guideline_v1.pdf`, `changelog.md`, `iaa_report.md` |
 
 ---
 
