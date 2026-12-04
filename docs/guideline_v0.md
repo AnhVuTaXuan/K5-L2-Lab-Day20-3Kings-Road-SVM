@@ -122,6 +122,13 @@ Mỗi thành viên gán thử 1 frame trong CVAT theo v0, ghi **clip/frame, lự
 | Văn | `c02`, `f10` (`3kings_c02_011.jpg`) | Vạch mờ, dải phân cách & xe máy che |
 | Minh | `c03`, `f19` (`3kings_c03_020.jpg`) | Thuộc tính làn, đèn/biển & vùng không gán |
 
+### Danh sách ca còn chưa rõ (cần thống nhất sau pilot / triage)
+
+1. **Biên `drivable` khi không có bó vỉa** (ví dụ `c02, c08` có xe đỗ sát lề hoặc vỉa hè bằng mặt đường): lấy sát mép nhựa đường hay sát mép xe đỗ?
+2. **Đèn tín hiệu ban đêm bị lóa hoặc có đồng hồ đếm giây** (`c05, c09, c10`): gộp cả hộp đếm giây vào box `traffic_light` hay tách riêng?
+3. **Biển báo phụ dưới biển chính** (`c01, c04, c07`): gộp chung 1 box hay tách riêng, và biển quá mờ thì dùng `unknown` hay bỏ qua?
+4. **Vạch làn bị xe máy che kín nhiều frame liên tiếp** (`c02, c10`): ngưỡng mất hẳn để chuyển từ `occluded` sang kết thúc track và mở track mới.
+
 ## 6. Đóng băng v0, cập nhật v1 và lưu file
 
 1. Thống nhất và đóng băng v0 sau pilot.
